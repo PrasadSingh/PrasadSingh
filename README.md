@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Prasad Menda
 
-<!--
-**PrasadSingh/PrasadSingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Agentic AI & Business Intelligence Strategist at United Heritage Credit Union. I build AI agents, data products, and hackathon prototypes at the intersection of business, data, and AI.
 
-Here are some ideas to get you started:
+## Recent proof
+- **Porchlight** — built with my team at the Austin Claude Code Impact Lab (Dec 14, 2026): an AI-assisted welcome desk for nonprofit volunteers, with human approval of every message. https://github.com/jupiter-alchemist/HackathonTeamQwell
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+- Agentic AI workflows with human-in-the-loop oversight
+- Business intelligence, SQL, and Power BI for banking and finance
+- Hackathons and building products in public
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/prasad-menda-bab4b33a0/
